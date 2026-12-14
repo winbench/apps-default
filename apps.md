@@ -1988,6 +1988,22 @@ An offline documentation browser inspired by [Dash](https://kapeli.com/dash/).
 * VersionCheckXPath: `//a[@role='button']/@href`
 * VersionCheckPattern: `zeal-(?<Version>[\d\.]+)-windows-x86.msi`
 
+### Zeiger
+
+* ID: `Bench.Zeiger`
+* Label: Zeiger Image Viewer
+* Tags:
+    + gui
+    + image viewer
+* Website: <https://zeigerviewer.com>
+* License: Free
+* LicenseUrl: <https://zeigerviewer.com/license-agreement?lang=en>
+* Version: 0.3.0
+* Url: `https://zeigerviewer.com/dl/$:ArchiveName$`
+* Only64Bit: `true`
+* ArchiveName: `Zeiger_$:Version$_win_x64_portable.zip`
+* Launcher: `$:Label$`
+
 ### SQLite Browser
 
 DB Browser for SQLite is a high quality, visual, open source tool to create,
