@@ -1021,6 +1021,30 @@ Downloads are provided by community mirrors.
 The currently available mirrors are listed in
 <https://ziglang.org/download/community-mirrors.txt>.
 
+### Odin
+
+Fall in Love with Programming, all over Again.
+
+Odin needs the MSVC compiler and windows SDK from the “Desktop development with C++” component.
+If you don’t have this already, you can
+[download the installer here](https://visualstudio.microsoft.com/downloads/#build-tools-for-visual-studio-2022).
+Make sure to at least click on “Desktop development with C++”
+and tick the boxes for MSVC and the Windows SDK. 
+
+* ID: `Bench.Odin`
+* Tags:
+    + cli
+    + language
+    + compiler
+* Website: <https://odin-lang.org>
+* Docs:
+    + Documentation: <https://odin-lang.org/docs/>
+* Version: dev-2026-12
+* Only64Bit: `true`
+* Url: `https://github.com/odin-lang/Odin/releases/download/$:Version$/$:ArchiveName$`
+* ArchiveName: `odin-windows-amd64-$:Version$.zip`
+* ArchivePath: `dist`
+
 ### Go
 
 Go is an open source programming language that makes it easy
